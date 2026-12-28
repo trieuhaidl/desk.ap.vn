@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hướng dẫn cài Linux Mint 22.3 cho đầu ghi LinuxDVR | desk.ap.vn</title>
+<meta name="description" content="Hướng dẫn cài Linux Mint 22.3 Xfce từng bước: tải file ISO, tạo USB cài đặt, cài lên máy tính, thiết lập sau khi cài để làm đầu ghi camera LinuxDVR.">
+<link rel="canonical" href="https://desk.ap.vn/cai-linux-mint.html">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">desk.ap.vn</a><nav><a href="linuxdvr.html">LinuxDVR</a><a href="cai-linux-mint.html" aria-current="page">Cài Linux Mint</a><a href="linuxdvr.html#tai-ve">Tải về</a><a href="#lien-he">Liên hệ</a></nav></div></header>
+<main>
+<div class="intro"><div class="wrap">
+<h1>Cài Linux Mint 22.3 Xfce</h1>
+<p>Đây là bản LinuxDVR đã được thử nghiệm: <b>Linux Mint 22.3 "Zena" bản Xfce, 64 bit</b>. Miễn phí, nhẹ, chạy tốt trên máy cũ, được hỗ trợ cập nhật bảo mật tới tháng 4/2029. Cài mất khoảng 20 – 30 phút.</p>
+<nav class="toc" aria-label="Mục lục"><a href="#chuan-bi">Chuẩn bị</a><a href="#tai-iso">1. Tải file cài</a><a href="#tao-usb">2. Tạo USB</a><a href="#khoi-dong">3. Khởi động từ USB</a><a href="#cai">4. Cài đặt</a><a href="#sau-khi-cai">5. Sau khi cài</a></nav>
+</div></div>
+
+<section id="chuan-bi"><div class="wrap"><h2>Chuẩn bị</h2>
+<div class="two">
+<div class="box"><h3>Cần có</h3><ul>
+<li>USB từ <b>8 GB</b> trở lên (dữ liệu trên USB sẽ bị xóa).</li>
+<li>Một máy tính khác (Windows hoặc Linux) để tải file và tạo USB.</li>
+<li>Máy làm đầu ghi: CPU Intel 64 bit có đồ họa tích hợp, RAM từ 4 GB, ổ hệ thống từ 120 GB (nên dùng SSD). Xem <a href="linuxdvr.html#cau-hinh">cấu hình theo số camera</a>.</li>
+<li>Cắm dây mạng LAN.</li>
+</ul></div>
+<div class="warn"><b>Quan trọng:</b> cài Linux Mint sẽ <b>xóa toàn bộ ổ được chọn</b>. Chép dữ liệu cần giữ ra chỗ khác trước. Nếu máy đã có ổ ghi hình cũ (HDD), nên <b>rút dây ổ đó ra</b> trong lúc cài để không chọn nhầm, cài xong cắm lại.</div>
+</div></div></section>
+
+<section id="tai-iso"><div class="wrap"><h2>1. Tải file cài Linux Mint</h2>
+<p><a class="btn" href="https://mirrors.edge.kernel.org/linuxmint/stable/22.3/linuxmint-22.3-xfce-64bit.iso" data-dl="mint-iso">Tải Linux Mint 22.3 Xfce (2,8 GB)</a></p>
+<p class="note">File <code>linuxmint-22.3-xfce-64bit.iso</code>, tải từ máy chủ phản chiếu chính thức. Tải chậm thì chọn máy chủ khác ở <a href="https://www.linuxmint.com/download.php">trang tải của Linux Mint</a> (chọn bản <b>Xfce</b>).</p>
+<details><summary>Kiểm tra file tải về có nguyên vẹn không (không bắt buộc)</summary>
+<p class="note">Mã SHA-256 đúng của file:</p><pre class="hash"><code>45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776</code></pre>
+<p class="note">Trên Linux: <code>sha256sum linuxmint-22.3-xfce-64bit.iso</code>. Trên Windows (PowerShell): <code>Get-FileHash linuxmint-22.3-xfce-64bit.iso</code>. Hai mã phải giống hệt.</p></details>
+</div></section>
+
+<section id="tao-usb"><div class="wrap"><h2>2. Tạo USB cài đặt</h2>
+<div class="two">
+<div class="box"><h3>Trên Windows</h3><ol>
+<li>Tải <a href="https://rufus.ie/">Rufus</a> (hoặc <a href="https://etcher.balena.io/">balenaEtcher</a>).</li>
+<li>Cắm USB, mở Rufus, chọn USB ở mục <i>Device</i>.</li>
+<li>Bấm <i>SELECT</i>, chọn file ISO vừa tải.</li>
+<li>Bấm <i>START</i>. Hỏi chế độ ghi thì chọn <i>ISO Image mode</i> (mặc định). Đợi xong.</li>
+</ol></div>
+<div class="box"><h3>Trên Linux Mint có sẵn</h3><ol>
+<li>Cắm USB.</li>
+<li>Menu → <i>USB Image Writer</i> (Ghi ảnh USB).</li>
+<li>Chọn file ISO, chọn USB, bấm <i>Write</i>, nhập mật khẩu.</li>
+</ol></div>
+</div></div></section>
+
+<section id="khoi-dong"><div class="wrap"><h2>3. Khởi động máy từ USB</h2>
+<ol class="steps">
+<li><h3>Cắm USB vào máy làm đầu ghi, bật máy</h3><p>Ngay khi bật, bấm liên tục phím chọn ổ khởi động:</p>
+<div class="tbl"><table style="min-width:0"><thead><tr><th>Hãng mainboard / máy</th><th>Phím</th></tr></thead><tbody>
+<tr><td>ASUS</td><td><kbd>F8</kbd></td></tr>
+<tr><td>Gigabyte, Dell, Lenovo</td><td><kbd>F12</kbd></td></tr>
+<tr><td>MSI</td><td><kbd>F11</kbd></td></tr>
+<tr><td>HP</td><td><kbd>F9</kbd> (hoặc <kbd>Esc</kbd> rồi <kbd>F9</kbd>)</td></tr>
+<tr><td>ASRock</td><td><kbd>F11</kbd></td></tr>
+</tbody></table></div></li>
+<li><h3>Chọn USB</h3><p>Trong danh sách, chọn dòng có tên USB (ưu tiên dòng có chữ <i>UEFI</i>). Màn hình Linux Mint hiện ra, chọn <i>Start Linux Mint</i>.</p></li>
+<li><h3>Không thấy USB?</h3><p>Vào BIOS (thường bấm <kbd>Del</kbd> hoặc <kbd>F2</kbd> lúc bật máy), kiểm tra đã bật khởi động USB. Linux Mint chạy được khi bật Secure Boot, nhưng nếu không khởi động được thì tắt Secure Boot.</p></li>
+</ol>
+</div></section>
+
+<section id="cai"><div class="wrap"><h2>4. Cài đặt</h2>
+<ol class="steps">
+<li><h3>Bấm đúp biểu tượng <i>Install Linux Mint</i> trên màn hình</h3><p>Chọn ngôn ngữ (Tiếng Việt hoặc English), chọn bàn phím <i>English (US)</i>.</p></li>
+<li><h3>Codec đa phương tiện</h3><p>Tick <i>Install multimedia codecs</i> (Cài đặt bộ giải mã đa phương tiện).</p></li>
+<li><h3>Chọn ổ cài</h3><p>Chọn <i>Erase disk and install Linux Mint</i> (Xóa ổ đĩa và cài đặt), bấm <i>Install Now</i>. Nếu máy có nhiều ổ, kiểm tra kỹ <b>chọn đúng ổ SSD hệ thống</b>, không chọn ổ ghi hình.</p></li>
+<li><h3>Múi giờ</h3><p>Chọn <i>Ho Chi Minh</i> (Việt Nam). Giờ máy đúng thì giờ bản ghi mới đúng.</p></li>
+<li><h3>Tài khoản</h3><p>Nhập tên, tên máy, mật khẩu (ghi lại cẩn thận). Chọn <i>Log in automatically</i> (Tự động đăng nhập) để máy tự vào phần mềm khi bật.</p></li>
+<li><h3>Đợi cài xong, khởi động lại</h3><p>Rút USB khi được nhắc, bấm Enter. Máy khởi động vào Linux Mint.</p></li>
+</ol>
+</div></section>
+
+<section id="sau-khi-cai"><div class="wrap"><h2>5. Sau khi cài</h2>
+<ol class="steps">
+<li><h3>Cập nhật lần đầu</h3><p>Mở <i>Update Manager</i> (Trình quản lý cập nhật) trong menu, bấm cài các bản cập nhật, khởi động lại máy. LinuxDVR sẽ tắt chế độ tự cập nhật sau này để máy chạy ổn định.</p></li>
+<li><h3>Cắm lại ổ ghi hình (nếu đã rút)</h3><p>Tắt máy, cắm lại ổ, bật máy. Ổ ghi hình cũ của LinuxDVR được phần mềm nhận lại khi khôi phục cấu hình.</p></li>
+<li><h3>Cài LinuxDVR</h3><p>Tải và cài theo <a href="linuxdvr.html#cai-dat">hướng dẫn cài LinuxDVR</a>. Trình cài đặt ban đầu sẽ giúp định dạng ổ, thêm camera, bật tự chạy, tự đăng nhập, không ngủ, không khóa màn hình.</p></li>
+<li><h3>Cài BIOS tự bật khi có điện</h3><p>Vào BIOS, mục <i>Restore AC Power Loss</i> (hoặc <i>AC Back</i>, <i>After Power Loss</i>) chọn <i>Power On</i>.</p></li>
+</ol>
+<p><a class="btn" href="linuxdvr.html#tai-ve">Tải LinuxDVR</a></p>
+</div></section>
+
+<section id="lien-he"><div class="wrap"><h2>Cần giúp?</h2><p class="note">Hỗ trợ cài đặt: điện thoại <a href="tel:0935602844">0935 602 844</a> hoặc <a href="https://zalo.me/0935602844">nhắn Zalo</a>.</p></div></section>
+</main>
+<footer><div class="wrap">© 2026 desk.ap.vn · Trang chỉ đếm lượt xem ẩn danh, không dùng cookie · Linux Mint là thương hiệu của dự án Linux Mint.</div></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
