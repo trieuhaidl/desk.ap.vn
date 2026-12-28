@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn sử dụng Paint</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1f2430;--muted:#5b6475;--line:#e3e6ee;--brand:#5b4fe0;--brand2:#3b8fe0;--warn:#fff4c2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans","DejaVu Sans",system-ui,sans-serif}
+header{background:linear-gradient(135deg,#4f8cff,#7b3fe4);color:#fff;padding:28px 32px}
+header .wrap{display:flex;gap:18px;align-items:center;max-width:1180px;margin:auto}
+header img{width:64px;height:64px}
+header h1{margin:0;font-size:28px}
+header p{margin:2px 0 0;opacity:.9}
+.layout{display:flex;gap:28px;max-width:1180px;margin:24px auto;padding:0 16px}
+nav{position:sticky;top:16px;align-self:flex-start;width:250px;flex:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 10px}
+nav b{display:block;padding:0 10px 6px;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+nav a{display:block;padding:5px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px}
+nav a:hover{background:#eef0ff;color:var(--brand)}
+#tim{width:100%;margin:0 0 8px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;font:inherit}
+main{flex:1;min-width:0}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 28px;margin-bottom:22px}
+h2{margin:0 0 10px;font-size:23px;color:var(--brand)}
+h3{margin:18px 0 6px;font-size:18px}
+figure{margin:14px 0}
+figure img{max-width:100%;border:1px solid var(--line);border-radius:10px;box-shadow:0 4px 14px rgba(20,20,60,.08);cursor:zoom-in}
+figcaption{color:var(--muted);font-size:14px;margin-top:4px}
+ol li,ul li{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#f0f2f8}
+kbd{background:#eef0f5;border:1px solid #cfd4e0;border-bottom-width:2px;border-radius:5px;padding:0 6px;font:13px/1.6 monospace;white-space:nowrap}
+.tip{background:#eaf4ff;border-left:4px solid var(--brand2);padding:10px 14px;border-radius:8px;margin:12px 0}
+.warn{background:var(--warn);border-left:4px solid #e0b000;padding:10px 14px;border-radius:8px;margin:12px 0}
+.tool{font-size:19px;display:inline-block;min-width:26px;text-align:center}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:10px 0 30px}
+#zoom{position:fixed;inset:0;background:rgba(10,12,20,.88);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+#zoom img{max-width:96vw;max-height:94vh;border-radius:8px;background:#fff}
+.an{display:none}
+@media (max-width:900px){.layout{flex-direction:column}nav{position:static;width:auto}}
+@media print{nav,#zoom{display:none}.layout{display:block}section{break-inside:avoid;border:0}header{-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../paint-vn.svg" alt="">
+  <div><h1>Hướng dẫn sử dụng Paint</h1>
+  <p>Vẽ &amp; ghi chú ảnh · Dấu thời gian · Sắp xếp ảnh · Đổi cỡ · Làm ảnh thẻ</p></div>
+</div></header>
+
+<div class="layout">
+<nav>
+  <input id="tim" placeholder="🔍 Tìm trong hướng dẫn…">
+  <b>Mục lục</b>
+  <a href="#mo">1. Mở Paint</a>
+  <a href="#ve">2. Vẽ và ghi chú lên ảnh</a>
+  <a href="#sua">3. Sửa, di chuyển, xóa hình đã vẽ</a>
+  <a href="#luu">4. Mở, lưu, chép ảnh</a>
+  <a href="#anh">5. Cắt, xoay, đổi cỡ ảnh</a>
+  <a href="#dau">6. Dấu thời gian kiểu máy ảnh</a>
+  <a href="#dauhl">7. Đóng dấu ngày hàng loạt</a>
+  <a href="#sapxep">8. Sắp xếp ảnh &amp; gộp ảnh trùng</a>
+  <a href="#doico">9. Đổi cỡ ảnh hàng loạt</a>
+  <a href="#anhthe">10. Làm ảnh thẻ</a>
+  <a href="#in">11. In ảnh thẻ</a>
+  <a href="#chup">12. Dùng với app Chụp màn hình</a>
+  <a href="#capnhat">13. Cập nhật phần mềm</a>
+  <a href="#phim">14. Bảng phím tắt</a>
+  <a href="#hoi">15. Hỏi đáp – lỗi thường gặp</a>
+</nav>
+
+<main>
+
+<section id="mo">
+<h2>1. Mở Paint</h2>
+<ul>
+  <li><b>Nhấp đúp biểu tượng Paint</b> ngoài màn hình nền, hoặc vào <b>Menu ứng dụng → Đồ họa → Paint</b>.</li>
+  <li><b>Chuột phải</b> vào biểu tượng Paint trong menu để mở nhanh: <b>Làm ảnh thẻ</b>, <b>Sắp xếp ảnh theo ngày</b>, <b>Đổi cỡ ảnh hàng loạt</b>.</li>
+  <li>Kéo thả một file ảnh vào cửa sổ Paint để mở ảnh đó.</li>
+</ul>
+<figure><img src="anh/01-cua-so-chinh.jpg" alt="Cửa sổ chính"><figcaption>Cửa sổ chính: thanh công cụ ở trên, ảnh ở giữa, thanh trạng thái (kích thước ảnh, mức phóng) ở dưới.</figcaption></figure>
+</section>
+
+<section id="ve">
+<h2>2. Vẽ và ghi chú lên ảnh</h2>
+<figure><img src="anh/02-thanh-cong-cu.jpg" alt="Thanh công cụ"><figcaption>① Công cụ vẽ · ② Màu, độ dày nét, tô kín, cỡ chữ · ③ Hoàn tác, làm lại, xóa, chép ảnh, lưu</figcaption></figure>
+<table>
+<tr><th>Nút</th><th>Công cụ</th><th>Cách dùng</th></tr>
+<tr><td class="tool">⬚</td><td>Chọn / di chuyển <kbd>V</kbd></td><td>Bấm vào hình để chọn, kéo để di chuyển. Kéo ở chỗ trống để chọn nhiều hình.</td></tr>
+<tr><td class="tool">✎</td><td>Bút <kbd>P</kbd></td><td>Vẽ tự do.</td></tr>
+<tr><td class="tool">▬</td><td>Bút dạ quang <kbd>M</kbd></td><td>Tô nổi bật chữ (màu trong suốt).</td></tr>
+<tr><td class="tool">╱</td><td>Đường thẳng <kbd>L</kbd></td><td>Giữ <kbd>Shift</kbd> để vẽ thẳng ngang / dọc / chéo 45°.</td></tr>
+<tr><td class="tool">➜</td><td>Mũi tên <kbd>A</kbd></td><td>Kéo từ đuôi tới chỗ cần chỉ.</td></tr>
+<tr><td class="tool">▭ ◯</td><td>Khung, hình elip <kbd>R</kbd> <kbd>E</kbd></td><td>Giữ <kbd>Shift</kbd> để được hình vuông / tròn. Tick <b>Tô kín</b> để tô cả bên trong.</td></tr>
+<tr><td class="tool">T</td><td>Chữ <kbd>T</kbd></td><td>Bấm vào ảnh rồi gõ (gõ tiếng Việt được). Bấm ra ngoài là xong.</td></tr>
+<tr><td class="tool">①</td><td>Đánh số <kbd>N</kbd></td><td>Mỗi lần bấm đặt một số, tự tăng 1, 2, 3…</td></tr>
+<tr><td class="tool">▦</td><td>Làm mờ <kbd>B</kbd></td><td>Kéo khung lên chỗ cần che (số điện thoại, biển số…). Ô <b>Nét</b> càng lớn càng mờ.</td></tr>
+<tr><td class="tool">🕒</td><td>Dấu thời gian <kbd>D</kbd></td><td>Xem <a href="#dau">mục 6</a>.</td></tr>
+</table>
+<div class="tip">💡 Chọn màu bằng ô vuông màu (hoặc phím <kbd>C</kbd>). Đang chọn một hình mà đổi màu / độ dày → hình đó đổi theo.</div>
+</section>
+
+<section id="sua">
+<h2>3. Sửa, di chuyển, xóa hình đã vẽ</h2>
+<p>Khác Paint của Windows: <b>mọi hình, chữ, mũi tên đã vẽ vẫn sửa được</b> cho tới khi bạn lưu ảnh.</p>
+<figure><img src="anh/03-chon-doi-tuong.jpg" alt="Chọn hình"><figcaption>Hình đang chọn có khung xanh nét đứt và 8 nút vuông trắng.</figcaption></figure>
+<ul>
+  <li><b>Di chuyển:</b> rê chuột lên hình (con trỏ thành ✥) rồi kéo. Hoặc dùng phím mũi tên (giữ <kbd>Shift</kbd> = nhảy 10 điểm).</li>
+  <li><b>Đổi cỡ:</b> kéo các <b>nút vuông trắng</b> ở góc / cạnh. Giữ <kbd>Shift</kbd> khi kéo góc để giữ tỉ lệ.</li>
+  <li><b>Sửa chữ:</b> nhấp đúp vào chữ. <b>Sửa dấu thời gian:</b> nhấp đúp vào dấu.</li>
+  <li><b>Xóa:</b> chọn hình rồi bấm <kbd>Delete</kbd> (hoặc nút 🗑).</li>
+  <li><b>Nhân bản:</b> <kbd>Ctrl</kbd>+<kbd>D</kbd>. <b>Lên trên / xuống dưới:</b> <kbd>Ctrl</kbd>+<kbd>]</kbd> / <kbd>Ctrl</kbd>+<kbd>[</kbd>.</li>
+  <li><b>Hoàn tác / làm lại:</b> <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd> – áp dụng cho cả vẽ, kéo, đổi cỡ, xóa.</li>
+</ul>
+</section>
+
+<section id="luu">
+<h2>4. Mở, lưu, chép ảnh</h2>
+<table>
+<tr><th>Việc</th><th>Cách làm</th></tr>
+<tr><td>Mở ảnh</td><td><kbd>Ctrl</kbd>+<kbd>O</kbd> hoặc kéo thả file vào cửa sổ</td></tr>
+<tr><td>Ảnh trắng mới</td><td><kbd>Ctrl</kbd>+<kbd>N</kbd>, nhập rộng × cao</td></tr>
+<tr><td>Lưu / Lưu thành</td><td><kbd>Ctrl</kbd>+<kbd>S</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> – PNG, JPG, BMP, WebP. Hình vẽ được gộp vào ảnh khi lưu.</td></tr>
+<tr><td>Chép ảnh để dán vào Zalo, Word…</td><td>Không chọn hình nào rồi <kbd>Ctrl</kbd>+<kbd>C</kbd> (hoặc nút ⧉)</td></tr>
+<tr><td>Dán ảnh khác vào</td><td><kbd>Ctrl</kbd>+<kbd>V</kbd> – ảnh dán vào thành một hình kéo / đổi cỡ được</td></tr>
+<tr><td>Phóng to / thu nhỏ</td><td><kbd>Ctrl</kbd> + lăn chuột · <kbd>Ctrl</kbd>+<kbd>0</kbd> vừa cửa sổ · <kbd>Ctrl</kbd>+<kbd>1</kbd> 100 %</td></tr>
+</table>
+<div class="warn">⚠ Ảnh JPG không có nền trong suốt – phần trong suốt sẽ thành nền trắng.</div>
+</section>
+
+<section id="anh">
+<h2>5. Cắt, xoay, đổi cỡ ảnh</h2>
+<ul>
+  <li><b>Cắt ảnh:</b> vẽ một khung <span class="tool">▭</span> quanh phần muốn giữ → chọn khung đó → <b>Ảnh → Cắt ảnh theo vùng chọn</b> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>).</li>
+  <li><b>Xoay / lật:</b> menu <b>Ảnh</b> → Xoay phải 90° (<kbd>Ctrl</kbd>+<kbd>R</kbd>), xoay trái, xoay 180°, lật ngang, lật dọc. Hình đã vẽ xoay theo.</li>
+  <li><b>Đổi cỡ ảnh:</b> <b>Ảnh → Đổi cỡ ảnh</b> (<kbd>Ctrl</kbd>+<kbd>W</kbd>):</li>
+</ul>
+<figure><img src="anh/07-doi-co-anh.jpg" alt="Đổi cỡ ảnh" style="max-width:460px"><figcaption>Chọn theo phần trăm, theo pixel, hoặc cạnh dài nhất (1280 px là cỡ hợp gửi Zalo). Dòng cuối cho biết cỡ mới.</figcaption></figure>
+</section>
+
+<section id="dau">
+<h2>6. Dấu thời gian kiểu máy ảnh</h2>
+<p>Đóng ngày tháng lên ảnh giống máy ảnh cầm tay ngày xưa (số LED màu cam ở góc) – để sau này xem ảnh vẫn nhớ ngày kỷ niệm.</p>
+<ol>
+  <li>Mở ảnh, bấm <b>Ảnh → 🕒 Đóng dấu thời gian vào góc</b> (<kbd>Ctrl</kbd>+<kbd>T</kbd>).</li>
+  <li>Chọn <b>ngày lấy từ đâu</b>: ngày chụp trong ảnh (EXIF), ngày trong tên file, giờ sửa file, hôm nay, hoặc <b>Nhập tay</b> (gõ <code>15/08/2019</code>, hay chữ tùy ý như <code>Khoảng 2015</code>).</li>
+  <li>Chọn kiểu: kiểu ngày, kèm giờ / thứ, số LED hay chữ thường, màu, vị trí góc, cỡ chữ. Có thể thêm <b>chú thích</b> ở dòng trên.</li>
+  <li>Bấm <b>Đóng dấu</b>. Dấu là một hình như các hình khác: kéo đi được, nhấp đúp để sửa, <kbd>Delete</kbd> để xóa.</li>
+</ol>
+<figure><img src="anh/04-hop-dau-thoi-gian.jpg" alt="Hộp dấu thời gian"><figcaption>Bên phải là xem trước. Paint nhớ kiểu dấu cho lần sau.</figcaption></figure>
+</section>
+
+<section id="dauhl">
+<h2>7. Đóng dấu ngày hàng loạt</h2>
+<p>Dùng cho cả thư mục ảnh điện thoại, ảnh tải từ Facebook / Zalo chép về máy lộn xộn.</p>
+<ol>
+  <li><b>Tệp → 📅 Đóng dấu ngày hàng loạt</b> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd>).</li>
+  <li>Bấm <b>Thêm thư mục</b> (lấy cả thư mục con) hoặc <b>Thêm ảnh</b>.</li>
+  <li>Paint tự đoán ngày từng ảnh. Cột <b>Lấy từ</b> cho biết nguồn; <b>⚠ Giờ sửa file</b> = chỉ là đoán (thường là ngày chép file), nên kiểm tra lại.</li>
+  <li>Sửa ngày: nhấp đúp vào ô ngày. Nhiều ảnh cùng ngày (vd cả đám cưới): chọn các dòng → gõ ngày chung → <b>Gán cho các dòng đang chọn</b>.</li>
+  <li>Bấm <b>📅 Đóng dấu</b>.</li>
+</ol>
+<figure><img src="anh/05-dong-dau-hang-loat.jpg" alt="Đóng dấu hàng loạt"></figure>
+<div class="tip">💡 <b>Ảnh gốc không bị đổi.</b> Ảnh đã đóng dấu được lưu vào thư mục mới <code>Da_dong_dau</code>. Tick “Ghi ngày vào EXIF” để trình xem ảnh / Google Photos xếp ảnh đúng năm.</div>
+</section>
+
+<section id="sapxep">
+<h2>8. Sắp xếp ảnh theo ngày &amp; gộp ảnh trùng</h2>
+<p>Dọn kho ảnh lộn xộn (nhiều lần đổi điện thoại, chép đi chép lại) thành các thư mục theo năm / ngày, và bỏ ảnh trùng.</p>
+<ol>
+  <li><b>Tệp → 🗂 Sắp xếp ảnh theo ngày + gộp ảnh trùng</b>.</li>
+  <li><b>Thêm thư mục</b> ảnh lộn xộn, chọn <b>thư mục đích</b> và <b>kiểu thư mục</b> (vd <code>2019/2019-08-15/</code>).</li>
+  <li>Chọn <b>Chép</b> (an toàn – giữ nguyên chỗ cũ) hoặc <b>Chuyển hẳn</b>.</li>
+  <li>Bấm <b>🔍 Quét</b> – xem trước cây thư mục, số ảnh trùng, dung lượng tiết kiệm. <b>Chưa chép gì ở bước này.</b></li>
+  <li>Bấm <b>▶ Thực hiện</b>.</li>
+</ol>
+<figure><img src="anh/06-sap-xep-anh.jpg" alt="Sắp xếp ảnh"></figure>
+<div class="tip">💡 Paint <b>không xóa file nào</b>. Ảnh trùng (giống hệt) chỉ giữ 1 bản; ở chế độ Chuyển, bản trùng được chuyển vào <code>_Trung_lap</code> để bạn tự xem rồi xóa. Làm nhầm? Bấm <b>↶ Hoàn tác lần trước</b>.</div>
+</section>
+
+<section id="doico">
+<h2>9. Đổi cỡ ảnh hàng loạt</h2>
+<p>Thu nhỏ nhiều ảnh để gửi Zalo / email nhanh, nhẹ.</p>
+<ol>
+  <li><b>Tệp → ⇲ Đổi cỡ ảnh hàng loạt</b>, thêm thư mục / ảnh.</li>
+  <li>Chọn cỡ (cạnh dài 1280 px thường là đủ), định dạng, và nếu cần <b>Mỗi ảnh tối đa … KB</b>.</li>
+  <li>Bấm <b>⇲ Đổi cỡ</b>. Ảnh mới lưu vào thư mục <code>Da_doi_co</code>, ảnh gốc giữ nguyên. Xong sẽ báo dung lượng trước / sau.</li>
+</ol>
+<figure><img src="anh/08-doi-co-hang-loat.jpg" alt="Đổi cỡ hàng loạt" style="max-width:640px"></figure>
+</section>
+
+<section id="anhthe">
+<h2>10. Làm ảnh thẻ</h2>
+<p>Ảnh thẻ 2×3, 3×4, 4×6 cm, thay nền trắng / xanh tự động (AI chạy ngay trên máy, không cần mạng).</p>
+<ol>
+  <li>Mở ảnh chân dung → <b>Ảnh → 🪪 Làm ảnh thẻ</b> (<kbd>Ctrl</kbd>+<kbd>I</kbd>). Hoặc chuột phải biểu tượng Paint → <b>Làm ảnh thẻ</b> → <b>Mở ảnh khác</b>.</li>
+  <li>Khung vàng <b>tự căn theo khuôn mặt</b>. Muốn chỉnh: kéo khung, lăn chuột để to / nhỏ. Mặt nằm trong hình elip, mắt gần đường ngang là đẹp. Nút <b>🎯 Căn theo khuôn mặt</b> để căn lại.</li>
+  <li>Chọn <b>Cỡ ảnh</b> và <b>Nền</b> (Trắng, Xanh dương, Xanh nhạt, Màu khác, hoặc Giữ nền gốc).</li>
+  <li><b>Chỉnh ảnh:</b> Làm sáng da, Mịn da, Làm nét; Làm mềm viền nếu viền tóc hơi cứng.</li>
+</ol>
+<figure><img src="anh/09-anh-the.jpg" alt="Làm ảnh thẻ"><figcaption>(Ảnh minh họa dùng chân dung vẽ giả.)</figcaption></figure>
+<h3>Xem trước phóng to</h3>
+<p>Bấm vào <b>ảnh xem trước</b> (hoặc nút 🔍) để mở cửa sổ lớn. Cửa sổ <b>tự cập nhật mỗi lần bạn chỉnh</b>; lăn chuột để soi kỹ viền tóc, tick <b>So sánh trước / sau</b>, nút <b>Cỡ in thật</b> để xem đúng kích thước khi in.</p>
+<figure><img src="anh/10-xem-truoc-phong-to.jpg" alt="Xem trước phóng to" style="max-width:560px"></figure>
+<div class="tip">💡 Ảnh đẹp nhất khi: chụp thẳng mặt, đủ sáng, <b>trước tường trơn</b>, ảnh gốc rõ nét. Ảnh chụp xa / ảnh nhỏ → Paint báo <b>⚠ ảnh gốc nhỏ – in sẽ hơi mờ</b>.</div>
+</section>
+
+<section id="in">
+<h2>11. In ảnh thẻ</h2>
+<ol>
+  <li>Trong nhóm <b>In nhiều ảnh</b>: chọn <b>Khổ giấy</b> (A4, 10×15 giấy ảnh, 13×18, A5).</li>
+  <li><b>Số tấm:</b> mặc định tick <b>Kín cả tờ</b>. Chỉ cần vài tấm → bỏ tick rồi gõ số (vd 4).</li>
+  <li>Muốn in nhiều cỡ trên cùng tờ: tick <b>Trộn thêm cỡ khác</b> rồi nhập số cho từng cỡ.</li>
+  <li><b>👁 Xem tờ in</b> để kiểm tra → <b>🖨 In…</b> chọn máy in, hoặc <b>💾 Lưu tờ in</b> (nên chọn PDF).</li>
+</ol>
+<figure><img src="anh/11-to-in.jpg" alt="Tờ in" style="max-width:520px"><figcaption>Giấy 10×15 cm xếp kín 8 ảnh 3×4, có đường cắt.</figcaption></figure>
+<div class="warn">⚠ Khi in từ file PDF, chọn tỉ lệ <b>100 % / Kích thước thật</b> (không chọn “Vừa trang”) để ảnh đúng 3×4 cm.</div>
+</section>
+
+<section id="chup">
+<h2>12. Dùng với app Chụp màn hình</h2>
+<ul>
+  <li>Chụp xong (<kbd>Print</kbd> hoặc <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>), bấm nút <b>🎨</b> (hoặc <kbd>Ctrl</kbd>+<kbd>P</kbd>) để mở ảnh vừa chụp bằng Paint – vẽ thêm, đóng dấu ngày, lưu.</li>
+  <li>Muốn bấm <kbd>Enter</kbd> là mở luôn Paint: chuột phải biểu tượng Chụp màn hình ở khay → tick <b>Xong (Enter) → mở luôn bằng Paint</b>.</li>
+</ul>
+</section>
+
+<section id="capnhat">
+<h2>13. Cập nhật phần mềm</h2>
+<p>Bản mới đăng ở <a href="../../paint.html#tai-ve">desk.ap.vn/paint.html</a>. Tải file <code>.deb</code> mới và bấm đúp để cài đè.</p>
+<p>Nếu Paint đang mở lúc cài, đầu cửa sổ hiện băng vàng. Bấm <b>Cập nhật ngay</b> – ảnh chưa lưu sẽ được hỏi lưu trước.</p>
+<figure><img src="anh/12-bang-cap-nhat.jpg" alt="Băng cập nhật"></figure>
+</section>
+
+<section id="phim">
+<h2>14. Bảng phím tắt</h2>
+<table>
+<tr><th>Phím</th><th>Việc</th><th>Phím</th><th>Việc</th></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd> / <kbd>S</kbd></td><td>Mở / Lưu</td><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Y</kbd></td><td>Hoàn tác / Làm lại</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>V</kbd></td><td>Chép / Dán</td><td><kbd>Delete</kbd></td><td>Xóa hình đang chọn</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>D</kbd></td><td>Nhân bản</td><td><kbd>Ctrl</kbd>+<kbd>A</kbd></td><td>Chọn tất cả hình</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>T</kbd></td><td>Dấu thời gian</td><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td><td>Làm ảnh thẻ</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>W</kbd></td><td>Đổi cỡ ảnh</td><td><kbd>Ctrl</kbd>+<kbd>R</kbd></td><td>Xoay phải 90°</td></tr>
+<tr><td><kbd>Ctrl</kbd> + lăn chuột</td><td>Phóng to / thu nhỏ</td><td><kbd>Ctrl</kbd>+<kbd>0</kbd></td><td>Vừa cửa sổ</td></tr>
+<tr><td><kbd>V P M L A R E T N B D</kbd></td><td colspan="3">Chọn công cụ: Chọn, Bút, Dạ quang, Đường, Mũi tên, Khung, Elip, Chữ, Số, Làm mờ, Dấu thời gian</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Bỏ chọn, về công cụ Chọn</td><td><kbd>F1</kbd></td><td>Mở hướng dẫn này</td></tr>
+</table>
+</section>
+
+<section id="hoi">
+<h2>15. Hỏi đáp – lỗi thường gặp</h2>
+<h3>Vẽ xong không kéo được hình?</h3>
+<p>Rê chuột đúng lên nét / chữ (con trỏ đổi thành ✥) rồi mới kéo. Với khung không tô, phải bấm đúng vào đường viền.</p>
+<h3>Lưu rồi mở lại không sửa được chữ nữa?</h3>
+<p>Khi lưu PNG / JPG, hình vẽ đã gộp vào ảnh. Muốn sửa thì sửa trước khi lưu, hoặc dùng <kbd>Ctrl</kbd>+<kbd>Z</kbd> khi chưa đóng Paint.</p>
+<h3>Ảnh thẻ viền tóc còn vệt / chưa sạch?</h3>
+<p>Mở <b>Xem trước phóng to</b> để kiểm tra, kéo <b>Làm mềm viền</b> lên 1–2 nấc. Tốt nhất chụp lại trước tường trơn, đủ sáng.</p>
+<h3>In ảnh thẻ bị to / nhỏ hơn 3×4 cm?</h3>
+<p>Trong hộp in của máy in chọn tỉ lệ <b>100 %</b>, tắt “Vừa trang / Fit to page”.</p>
+<h3>Đóng dấu ngày sai ngày?</h3>
+<p>Ảnh tải từ Facebook / Zalo thường mất ngày chụp → Paint chỉ đoán theo giờ sửa file (⚠). Nhấp đúp ô ngày để sửa trước khi đóng dấu.</p>
+</section>
+
+<footer>Paint · Design by: Hải IT Domex – 0935 602 844</footer>
+</main>
+</div>
+
+<div id="zoom"><img alt=""></div>
+<script>
+// bấm ảnh để phóng to
+const z = document.getElementById('zoom'), zi = z.querySelector('img');
+document.querySelectorAll('figure img').forEach(i => i.addEventListener('click', () => { zi.src = i.src; z.style.display = 'flex'; }));
+z.addEventListener('click', () => z.style.display = 'none');
+document.addEventListener('keydown', e => { if (e.key === 'Escape') z.style.display = 'none'; });
+// tìm trong hướng dẫn: ẩn mục không có chữ cần tìm
+document.getElementById('tim').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll('main section').forEach(s => s.classList.toggle('an', q && !s.innerText.toLowerCase().includes(q)));
+});
+</script>
+</body>
+</html>

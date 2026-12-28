@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hướng dẫn Chụp màn hình</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1f2328;--mut:#5b6470;--acc:#0a84ff;--bd:#dde1e6}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--card:#20242a;--fg:#e8eaed;--mut:#a0a8b3;--bd:#333a42}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Noto Sans",sans-serif}
+nav{position:fixed;top:0;left:0;bottom:0;width:240px;overflow:auto;padding:20px 16px;border-right:1px solid var(--bd);background:var(--card)}
+nav a{display:block;color:var(--fg);text-decoration:none;padding:4px 8px;border-radius:6px;font-size:14px}
+nav a:hover{background:var(--bg);color:var(--acc)}
+main{margin-left:272px;max-width:900px;padding:24px 24px 60px}
+h1{margin:0 0 4px}h2{margin-top:40px;padding-top:8px;border-top:1px solid var(--bd)}
+img{max-width:100%;border:1px solid var(--bd);border-radius:8px;cursor:zoom-in;display:block;margin:12px 0}
+figcaption{color:var(--mut);font-size:14px;margin-top:-6px}
+kbd{border:1px solid var(--bd);border-bottom-width:2px;border-radius:4px;padding:0 6px;background:var(--card);font-size:14px}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:var(--card)}
+td,th{border:1px solid var(--bd);padding:6px 10px;text-align:left;vertical-align:top}
+.ic{font-size:20px;text-align:center;width:44px}
+.tip{background:var(--card);border-left:4px solid var(--acc);padding:10px 14px;border-radius:6px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.steps div{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:12px}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;cursor:zoom-out}
+#zoom img{max-width:95vw;max-height:95vh;cursor:zoom-out;border:0}
+footer{color:var(--mut);font-size:13px;margin-top:40px}
+@media (max-width:800px){nav{position:static;width:auto;border-right:0}main{margin:0;padding:16px}}
+@media print{nav{display:none}main{margin:0}}
+</style></head><body>
+<nav><b>📖 Mục lục</b>
+<a href="#nhanh">1. Dùng nhanh 3 bước</a><a href="#bat-dau">2. Bắt đầu chụp</a><a href="#vung">3. Chọn & chỉnh vùng</a>
+<a href="#cong-cu">4. Thanh công cụ</a><a href="#ve">5. Vẽ ghi chú</a><a href="#mau">6. Màu</a>
+<a href="#sua">7. Di chuyển, xóa, hoàn tác</a><a href="#luu">8. Lưu & dán ảnh</a><a href="#khay">9. Biểu tượng ở khay</a><a href="#quay">9b. Quay phim màn hình</a>
+<a href="#cai-dat">10. Cài đặt phím tắt, màu</a><a href="#cap-nhat">11. Cập nhật</a><a href="#phim">12. Bảng phím tắt</a><a href="#hoi">13. Hỏi đáp</a></nav>
+<main>
+<h1>Hướng dẫn sử dụng – Chụp màn hình</h1>
+<p>Chụp màn hình kiểu Snipping Tool của Windows: bấm phím, kéo chọn vùng, vẽ ghi chú, rồi dán ảnh vào Zalo, Word, email… <b>Chụp được cả khi menu chuột phải đang mở.</b></p>
+
+<h2 id="nhanh">1. Dùng nhanh 3 bước</h2>
+<div class="steps"><div><b>① Bấm phím</b><br><kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> hoặc <kbd>Print</kbd></div>
+<div><b>② Kéo chuột</b><br>chọn vùng cần chụp</div><div><b>③ Bấm <kbd>Enter</kbd></b><br>ảnh được lưu + chép sẵn → <kbd>Ctrl</kbd>+<kbd>V</kbd> để dán</div></div>
+
+<h2 id="bat-dau">2. Bắt đầu chụp</h2>
+<table><tr><th>Cách</th><th>Kết quả</th></tr>
+<tr><td><kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> hoặc <kbd>Print</kbd></td><td>Màn hình đóng băng → kéo chọn vùng</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Print</kbd></td><td>Chụp toàn màn hình, lưu + chép ngay</td></tr>
+<tr><td>Menu ứng dụng → <b>Chụp màn hình</b></td><td>Chọn vùng (chuột phải mục này: <i>sau 3 giây</i>, <i>toàn màn hình</i>, <i>cài đặt</i>, <i>hướng dẫn</i>)</td></tr>
+<tr><td>Bấm biểu tượng ở khay hệ thống</td><td>Chọn vùng</td></tr></table>
+<p>Ví dụ: đang mở menu chuột phải trên màn hình…</p>
+<img src="anh/00-man-hinh-co-menu.png" alt="Màn hình có menu chuột phải"><figcaption>Màn hình đang có menu chuột phải.</figcaption>
+<p>…bấm <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>: màn hình tối đi và <b>đứng yên</b>, menu vẫn nằm trong ảnh. Menu thật tự đóng, con trỏ thành dấu <b>+</b>.</p>
+<img src="anh/01-dong-bang.png" alt="Màn hình đóng băng"><figcaption>Màn hình đóng băng – chưa chọn vùng.</figcaption>
+
+<h2 id="vung">3. Chọn & chỉnh vùng chụp</h2>
+<img src="anh/02-chon-vung.png" alt="Vùng đã chọn">
+<ul><li><b>Kéo chuột</b> để chọn vùng. Góc trên hiện kích thước (vd 645 × 455).</li>
+<li><b>8 ô vuông xanh</b> ở góc và cạnh: kéo để <b>co giãn</b> vùng.</li>
+<li>Công cụ <b>✥</b> (phím <kbd>S</kbd>): kéo <b>bên trong</b> vùng để <b>di chuyển</b>; kéo bên ngoài để chọn lại vùng mới.</li>
+<li>Phím mũi tên: dịch vùng từng điểm; <kbd>Shift</kbd>+mũi tên: nới / thu cạnh phải, cạnh dưới.</li>
+<li><kbd>Ctrl</kbd>+<kbd>A</kbd>: chọn cả màn hình. <kbd>Esc</kbd> hoặc chuột phải chỗ trống: thoát.</li></ul>
+
+<h2 id="cong-cu">4. Thanh công cụ</h2>
+<p>Rê chuột lên nút sẽ hiện tên + phím tắt của nút:</p>
+<img src="anh/03-thanh-cong-cu.png" alt="Thanh công cụ">
+<table><tr><th class="ic">Nút</th><th>Tác dụng</th><th>Phím</th></tr>
+<tr><td class="ic">✥</td><td>Di chuyển / co giãn vùng chụp</td><td>S</td></tr>
+<tr><td class="ic">✎</td><td>Bút vẽ tự do</td><td>P</td></tr>
+<tr><td class="ic">╱</td><td>Đường thẳng</td><td>L</td></tr>
+<tr><td class="ic">➜</td><td>Mũi tên</td><td>A</td></tr>
+<tr><td class="ic">▭</td><td>Khung chữ nhật</td><td>R</td></tr>
+<tr><td class="ic">■</td><td>Khung tô kín (che hẳn)</td><td>F</td></tr>
+<tr><td class="ic">◯</td><td>Hình tròn / elip</td><td>E</td></tr>
+<tr><td class="ic">▌</td><td>Bút dạ quang (tô nổi)</td><td>M</td></tr>
+<tr><td class="ic">❶</td><td>Đánh số 1, 2, 3… tự tăng</td><td>N</td></tr>
+<tr><td class="ic">▦</td><td>Làm mờ / che thông tin (số tiền, số điện thoại…)</td><td>B</td></tr>
+<tr><td class="ic">T</td><td>Viết chữ</td><td>T</td></tr>
+<tr><td class="ic">●</td><td>Chọn màu</td><td>C</td></tr>
+<tr><td class="ic">3</td><td>Độ dày nét (hoặc lăn chuột)</td><td>W</td></tr>
+<tr><td class="ic">🗑</td><td>Xóa hình đang chọn</td><td>Delete</td></tr>
+<tr><td class="ic">↶ ↷</td><td>Hoàn tác / làm lại</td><td>Ctrl+Z / Ctrl+Y</td></tr>
+<tr><td class="ic">⎘</td><td>Chỉ chép vào bộ nhớ tạm</td><td>Ctrl+C</td></tr>
+<tr><td class="ic">💾</td><td>Chỉ lưu file</td><td>Ctrl+S</td></tr>
+<tr><td class="ic">…</td><td>Lưu thành… (chọn tên, chỗ lưu, PNG/JPG)</td><td>Ctrl+Shift+S</td></tr>
+<tr><td class="ic">✔</td><td><b>Xong: chép + lưu</b></td><td>Enter</td></tr>
+<tr><td class="ic">🎨</td><td>Lưu rồi mở bằng app Paint (đóng dấu ngày, vẽ thêm)</td><td>Ctrl+P</td></tr>
+<tr><td class="ic">✖</td><td>Hủy</td><td>Esc</td></tr>
+<tr><td class="ic">⚙</td><td>Cài đặt phím tắt, màu</td><td></td></tr>
+<tr><td class="ic">?</td><td>Mở hướng dẫn này</td><td>F1</td></tr></table>
+
+<h2 id="ve">5. Vẽ ghi chú</h2>
+<img src="anh/04-ve-ghi-chu.png" alt="Vẽ ghi chú"><figcaption>Bút dạ quang ở tiêu đề, số 1–2, vùng làm mờ che giá tiền, khung + mũi tên + chữ ở dòng Tổng cộng.</figcaption>
+<ul><li>Chọn công cụ rồi kéo chuột trong vùng chụp.</li>
+<li>Giữ <kbd>Shift</kbd> khi vẽ đường / mũi tên → thẳng ngang, dọc hoặc chéo 45°.</li>
+<li><b>Chữ</b>: bấm vào chỗ muốn viết rồi gõ (gõ được tiếng Việt); <kbd>Shift</kbd>+<kbd>Enter</kbd> xuống dòng, <kbd>Enter</kbd> xong.</li>
+<li><b>Đánh số</b>: mỗi lần bấm đặt 1 số, tự tăng 1, 2, 3…</li>
+<li><b>Làm mờ</b>: kéo khung lên chỗ cần che – thông tin không đọc được nữa.</li></ul>
+
+<h2 id="mau">6. Màu</h2>
+<img src="anh/05-bang-mau.png" alt="Bảng màu">
+<ul><li>Bấm nút <b>●</b> → chọn 1 trong 16 màu, hoặc <b>Màu khác…</b> để chọn tùy ý.</li>
+<li>Tick <b>Dùng cho mọi công cụ</b>: mọi công cụ cùng 1 màu. Bỏ tick: <b>mỗi công cụ nhớ màu riêng</b> (vd khung đỏ, bút dạ quang vàng).</li>
+<li>Đang chọn 1 hình đã vẽ mà đổi màu → hình đó đổi màu theo.</li>
+<li>Màu được nhớ cho lần chụp sau.</li></ul>
+
+<h2 id="sua">7. Di chuyển, xóa, hoàn tác</h2>
+<img src="anh/06-chon-hinh.png" alt="Hình đang chọn"><figcaption>Khung nét đứt xanh = hình đang được chọn.</figcaption>
+<ul><li>Rê chuột lên hình / chữ đã vẽ → con trỏ thành <b>bàn tay</b> → kéo để <b>di chuyển</b>.</li>
+<li>Bấm lên hình để chọn → <kbd>Delete</kbd> hoặc nút 🗑 để xóa. Nhanh hơn: <b>chuột phải lên hình</b> là xóa.</li>
+<li><kbd>Ctrl</kbd>+<kbd>Z</kbd> lùi lại từng bước (cả vẽ, kéo, xóa, đổi màu); <kbd>Ctrl</kbd>+<kbd>Y</kbd> làm lại.</li></ul>
+
+<h2 id="luu">8. Lưu & dán ảnh</h2>
+<img src="anh/07-ket-qua.png" alt="Ảnh kết quả"><figcaption>Ảnh nhận được sau khi bấm Enter.</figcaption>
+<ul><li><kbd>Enter</kbd> (hoặc nhấp đúp vào vùng chọn): ảnh được <b>chép sẵn</b> và <b>lưu</b> vào thư mục <code>Ảnh/ChupManHinh</code> (<code>~/Pictures/ChupManHinh</code>), tên theo ngày giờ.</li>
+<li>Mở Zalo / Word / email → bấm <kbd>Ctrl</kbd>+<kbd>V</kbd> để dán.</li>
+<li>Mở thư mục ảnh: chuột phải biểu tượng ở khay → <b>Mở thư mục ảnh</b>.</li></ul>
+
+<h2 id="khay">9. Biểu tượng ở khay hệ thống</h2>
+<p>App luôn chạy nền (biểu tượng góc dưới bên phải). Chuột phải biểu tượng:</p>
+<img src="anh/08-menu-khay.png" alt="Menu khay">
+<ul><li><b>Tự cập nhật khi mã thay đổi</b>: có bản mới thì tự chạy bản mới, không hỏi.</li>
+<li><b>Xong (Enter) → mở luôn bằng Paint</b>: bấm Enter là mở ảnh trong Paint.</li>
+<li><b>Chọn vùng xong → tự chép</b>: thả chuột là ảnh vùng đã nằm trong bộ nhớ tạm, dán luôn (Ctrl+V) vào Zalo, Word… không cần Ctrl+C.</li>
+<li><b>Khởi động lại app</b> khi phím chụp không phản ứng.</li></ul>
+
+<h2 id="quay">9b. Quay phim màn hình</h2>
+<p>Mở: chuột phải biểu tượng khay → <b>🎬 Quay màn hình…</b>. Hoặc trong màn chụp, chọn vùng rồi bấm nút <b>🎬</b> / <kbd>Ctrl</kbd>+<kbd>R</kbd> để quay ngay đúng vùng đó.</p>
+<img src="anh/13-quay-man-hinh.png" alt="Hộp Quay màn hình">
+<ul><li><b>Cả màn hình</b> hoặc <b>Vùng chọn</b> (bấm “Chọn vùng…” rồi kéo khung).</li>
+<li><b>Độ mượt</b> 15 / 24 / 30 khung/giây. <b>Âm thanh</b>: tiếng máy tính (loa), micro, hoặc cả hai.</li>
+<li>Hiện con trỏ chuột, đếm ngược 3 giây trước khi quay, chọn thư mục lưu (mặc định <code>~/Videos/QuayManHinh</code>).</li></ul>
+<p>Khi đang quay có thanh nổi nhỏ (kéo đi được), vùng quay có khung đỏ bên ngoài:</p>
+<img src="anh/14-thanh-quay.png" alt="Thanh điều khiển khi quay">
+<ul><li>⏸ <b>Tạm dừng</b> / tiếp tục – đoạn dừng không nằm trong video.</li>
+<li>⏹ <b>Dừng</b>: lưu file <b>MP4</b> (<code>Quay-năm-tháng-ngày-giờ-phút-giây.mp4</code>). ✖ <b>Hủy</b>: bỏ đoạn đang quay.</li>
+<li>Chỉ chạy trên phiên <b>X11</b> (Linux Mint mặc định). Máy có card Intel/AMD thì mã hóa bằng card đồ họa, nhẹ máy.</li></ul>
+
+<h2 id="cai-dat">10. Cài đặt phím tắt, màu</h2>
+<p>Mở: chuột phải biểu tượng khay → <b>Cài đặt…</b>, hoặc nút ⚙ trong màn chụp.</p>
+<img src="anh/09-cai-dat-phim.png" alt="Cài đặt phím tắt">
+<ul><li>Bấm vào ô rồi nhấn tổ hợp phím mới. “Meta” chính là phím <kbd>Win</kbd>. Nút ✖ để bỏ phím.</li>
+<li>Bên phải mỗi ô: <span style="color:#2e7d32">✔ không trùng</span> hoặc <span style="color:#c62828">⚠ trùng…</span>.</li></ul>
+<p>Nếu phím đang dùng cho việc khác của hệ thống, app sẽ hỏi:</p>
+<img src="anh/11-trung-phim.png" alt="Báo trùng phím">
+<ul><li><b>Chọn phím khác</b> (nên chọn), hoặc <b>Dùng cho app chụp</b>: phím đó chuyển sang app chụp; khi bỏ phím, lệnh cũ của hệ thống tự được trả lại.</li>
+<li>Phím công cụ bị trùng → ô tô đỏ, không cho lưu.</li></ul>
+<img src="anh/10-cai-dat-mau.png" alt="Cài đặt màu"><figcaption>Tab Màu: màu chung hoặc màu riêng từng công cụ.</figcaption>
+
+<h2 id="cap-nhat">11. Cập nhật</h2>
+<p>Bản mới đăng ở <a href="../../chup-man-hinh.html#tai-ve">desk.ap.vn/chup-man-hinh.html</a>. Tải file <code>.deb</code> mới và bấm đúp để cài đè – phím tắt, màu đã chọn vẫn giữ nguyên.</p>
+<p>Cài xong, app đang chạy nền tự thấy bản mới và hiện thông báo ở góc trên bên phải:</p>
+<img src="anh/12-cap-nhat.png" alt="Thông báo cập nhật">
+<p>Bấm <b>Cập nhật ngay</b> (khoảng 1 giây). Đang chụp dở thì app chờ chụp xong mới chạy bản mới.</p>
+
+<h2 id="phim">12. Bảng phím tắt</h2>
+<table><tr><th>Phím</th><th>Việc</th></tr>
+<tr><td><kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>, <kbd>Print</kbd></td><td>Chọn vùng chụp</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Print</kbd></td><td>Chụp toàn màn hình</td></tr>
+<tr><td><kbd>Enter</kbd> / <kbd>Esc</kbd></td><td>Xong (chép + lưu) / Hủy</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> · <kbd>Ctrl</kbd>+<kbd>S</kbd> · <kbd>Ctrl</kbd>+<kbd>P</kbd></td><td>Chép · Lưu · Mở bằng Paint</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td>Hoàn tác / Làm lại</td></tr>
+<tr><td><kbd>Delete</kbd>, chuột phải lên hình</td><td>Xóa hình</td></tr>
+<tr><td>S P L A R F E M N B T</td><td>Chọn công cụ (xem mục 4)</td></tr>
+<tr><td><kbd>C</kbd> · <kbd>W</kbd> / lăn chuột</td><td>Đổi màu · Đổi nét dày</td></tr>
+<tr><td><kbd>F1</kbd></td><td>Mở hướng dẫn</td></tr></table>
+
+<h2 id="hoi">13. Hỏi đáp</h2>
+<p><b>Bấm phím không thấy gì?</b> App chưa chạy: mở menu ứng dụng → <b>Chụp màn hình</b> (app tự chạy nền từ đó). Vẫn không được: chuột phải biểu tượng khay → <b>Khởi động lại app</b>.</p>
+<p><b>Bấm Win+Shift+S thì menu Start bật lên?</b> Đăng xuất rồi đăng nhập lại 1 lần sau khi cài.</p>
+<p><b>Ô đổi phím không nhận phím?</b> Phím đó đang bị hệ thống / app khác giữ – chọn phím khác.</p>
+<p><b>Ảnh lưu ở đâu?</b> Thư mục <code>~/Pictures/ChupManHinh</code>.</p>
+<div class="tip">Mẹo: muốn chụp menu chỉ hiện khi rê chuột, dùng <b>Chọn vùng sau 3 giây</b> (chuột phải biểu tượng khay hoặc mục trong menu ứng dụng).</div>
+<footer>Design by: Hải IT Domex - 0935 602 844</footer>
+</main>
+<div id="zoom" onclick="this.style.display='none'"><img alt=""></div>
+<script>
+document.querySelectorAll('main img').forEach(function(i){i.onclick=function(){var z=document.getElementById('zoom');z.firstChild.src=i.src;z.style.display='flex';};});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('zoom').style.display='none';});
+</script>
+</body></html>
