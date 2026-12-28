@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn Bảng chi tiết</title>
+<style>
+:root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --muted:#5b6475; --blue:#1a47b8; --line:#dde2ea; --key:#eef1f6; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "Noto Sans","DejaVu Sans",sans-serif; }
+header { background:var(--blue); color:#fff; padding:22px 24px; }
+header h1 { margin:0; font-size:26px; }
+header p { margin:4px 0 0; opacity:.9; }
+.wrap { display:flex; max-width:1300px; margin:0 auto; }
+nav { width:260px; flex:none; position:sticky; top:0; align-self:flex-start; max-height:100vh; overflow:auto; padding:18px 12px; }
+nav input { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:6px; font:inherit; margin-bottom:10px; }
+nav a { display:block; padding:5px 8px; color:var(--ink); text-decoration:none; border-radius:5px; font-size:15px; }
+nav a:hover { background:#e4e9f3; }
+main { flex:1; min-width:0; padding:18px 24px 60px; }
+section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 22px; margin-bottom:18px; }
+h2 { margin:0 0 10px; color:var(--blue); font-size:21px; }
+h3 { margin:16px 0 6px; font-size:17px; }
+figure { margin:12px 0; }
+figure img { max-width:100%; border:1px solid var(--line); border-radius:6px; cursor:zoom-in; display:block; }
+figcaption { color:var(--muted); font-size:14px; margin-top:4px; }
+.row { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+.row figure { flex:1 1 300px; }
+kbd { background:var(--key); border:1px solid #c9d0dc; border-bottom-width:2px; border-radius:4px; padding:0 6px; font:14px monospace; }
+table { border-collapse:collapse; width:100%; margin:8px 0; font-size:15px; }
+th, td { border:1px solid var(--line); padding:6px 9px; text-align:left; vertical-align:top; }
+th { background:#eef2fa; }
+.tip { background:#eef6ee; border-left:4px solid #2e8b57; padding:8px 12px; border-radius:4px; margin:10px 0; }
+.warn { background:#fff6e5; border-left:4px solid #e0a000; padding:8px 12px; border-radius:4px; margin:10px 0; }
+ol li, ul li { margin:3px 0; }
+#zoom { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; cursor:zoom-out; z-index:9; }
+#zoom img { max-width:96vw; max-height:94vh; background:#fff; }
+footer { text-align:center; color:var(--muted); font-size:14px; padding:10px 0 30px; }
+.hide { display:none; }
+@media (max-width:800px) { .wrap { display:block; } nav { position:static; width:auto; max-height:none; } main { padding:12px; } }
+@media print { nav, #zoom { display:none; } section { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Hướng dẫn sử dụng – Bảng chi tiết</h1>
+  <p>Đọc file rập DXF (AAMA) xuất từ Lectra Modaris → xếp bảng chi tiết cắt → xuất PDF / in. Bấm vào ảnh để phóng to.</p>
+</header>
+<div class="wrap">
+<nav>
+  <input id="q" type="search" placeholder="🔎 Tìm trong hướng dẫn…">
+  <a href="#b1">1. Các bước nhanh</a>
+  <a href="#b2">2. Mở file rập</a>
+  <a href="#b3">3. Cửa sổ kiểm tra chi tiết</a>
+  <a href="#b4">4. Màn hình sơ đồ & thanh công cụ</a>
+  <a href="#b5">5. Bảng chi tiết bên phải</a>
+  <a href="#b6">6. Kéo thả, loại vải, số lượng</a>
+  <a href="#b7">7. Menu chuột phải – xoay, lật, mũi tên</a>
+  <a href="#b8">8. Khổ giấy, tỷ lệ, xếp lại</a>
+  <a href="#b9">9. Ghi chú trên trang</a>
+  <a href="#b10">10. Xuất PDF và in</a>
+  <a href="#b11">11. Cài đặt</a>
+  <a href="#b12">12. Phím tắt</a>
+  <a href="#b13">13. Cập nhật phần mềm</a>
+  <a href="#b14">14. Hỏi đáp – xử lý lỗi</a>
+</nav>
+<main>
+
+<section id="b1">
+  <h2>1. Các bước nhanh</h2>
+  <ol>
+    <li>Bấm <b>📂 Mở DXF</b> (hoặc kéo file .dxf thả vào cửa sổ).</li>
+    <li>Trong <b>cửa sổ kiểm tra</b>: tick chi tiết cần in, sửa <b>SL cắt</b>, chọn <b>Loại vải</b>, nhập <b>Mã đơn</b> → bấm <b>OK – Xếp sơ đồ</b>.</li>
+    <li>Phần mềm tự xếp chi tiết lên trang theo từng loại vải. Kéo chi tiết để chỉnh vị trí nếu cần.</li>
+    <li>Thêm ghi chú (chữ, mũi tên, khoanh tròn) nếu cần.</li>
+    <li>Bấm <b>⇩ Xuất PDF</b> hoặc <b>🖨 In</b>.</li>
+  </ol>
+  <div class="tip">Mọi thay đổi (số lượng, loại vải, vị trí, ghi chú) được <b>tự lưu theo mã hàng</b>. Lần sau mở lại cùng mã hàng sẽ thấy đúng như cũ.</div>
+</section>
+
+<section id="b2">
+  <h2>2. Mở file rập</h2>
+  <figure><img src="anh/01-man-hinh-dau.jpg" alt="Màn hình khi mới mở"><figcaption>Màn hình khi mới mở phần mềm.</figcaption></figure>
+  <ul>
+    <li><b>📂 Mở DXF</b> (<kbd>Ctrl</kbd>+<kbd>O</kbd>): chọn file .dxf do Modaris xuất (chuẩn AAMA, đã tách chi tiết).</li>
+    <li>Có thể <b>kéo thả</b> file từ thư mục vào cửa sổ.</li>
+    <li>Mở được cả <b>file PDF đã xuất trước đó</b> từ phần mềm này để sửa tiếp – không cần file DXF.</li>
+    <li><b>Mã đơn</b> tự lấy từ chữ trong ngoặc của tên file, ví dụ <code>MAU001(DH-0001).dxf</code> → mã đơn <b>DH-0001</b>. Không có thì gõ vào ô <b>Mã đơn</b>.</li>
+  </ul>
+</section>
+
+<section id="b3">
+  <h2>3. Cửa sổ kiểm tra chi tiết</h2>
+  <figure><img src="anh/02-cua-so-kiem-tra.jpg" alt="Cửa sổ kiểm tra"><figcaption>Cửa sổ kiểm tra hiện ra mỗi khi mở file – xem lại trước khi xếp sơ đồ.</figcaption></figure>
+  <table>
+    <tr><th>Cột</th><th>Ý nghĩa</th></tr>
+    <tr><td>In</td><td>Tick = in chi tiết này. Tấm dựng hình (B, F, S), rập tinh, rập thành phẩm tự bỏ tick.</td></tr>
+    <tr><td>Ký hiệu</td><td>Category trong Modaris (S1, B2, F3…).</td></tr>
+    <tr><td>Tên (Trung) / Tên (Việt)</td><td>Tên trong file; gõ tên tiếng Việt một lần, phần mềm nhớ cho mọi mã hàng sau.</td></tr>
+    <tr><td>Tick ở Tên (Trung)</td><td>Mặc định tick hết. <b>Bỏ tick</b> = ẩn chữ Trung của chi tiết đó trên sơ đồ cho đỡ chiếm chỗ. Ô tick <b>ở tiêu đề cột</b> = tick / bỏ tick tất cả. Ẩn nhiều dòng: chọn các dòng (<kbd>Ctrl</kbd>+<kbd>A</kbd> = tất cả) rồi bấm <b>☐ Ẩn chữ Trung</b>. Trên sơ đồ: chuột phải chi tiết → Hiện chữ Trung.</td></tr>
+    <tr><td>SL file</td><td>Số lượng ghi trong file Lectra (để đối chiếu).</td></tr>
+    <tr><td>SL cắt</td><td>Số lượng in trên bảng (vd chi tiết cắt đôi → 2). Khác SL file thì được đánh dấu.</td></tr>
+    <tr><td>Loại vải</td><td>VC 1, Vải lót, Dựng keo, Lót túi… – mỗi loại vải là một dải trên trang.</td></tr>
+    <tr><td>Ghi chú</td><td>In ép, thêu, qua chuyền ủi keo…</td></tr>
+  </table>
+  <ul>
+    <li>Chọn nhiều dòng (<kbd>Shift</kbd>/<kbd>Ctrl</kbd> + bấm) rồi dùng hàng nút <b>“Các dòng đang chọn”</b> ở dưới để sửa một lần: In / Không in, đặt X n, SL theo file, đặt loại vải.</li>
+    <li><b>↺ Lấy lại mặc định</b>: bỏ hết chỉnh sửa, quay về theo file.</li>
+    <li>Dòng chữ đỏ <b>⚠</b> phía trên = cảnh báo về file (vd file chưa tách chi tiết, có điểm vẽ lạc).</li>
+    <li>Mở lại cửa sổ này bất cứ lúc nào bằng nút <b>☑ Kiểm tra</b> (<kbd>Ctrl</kbd>+<kbd>K</kbd>).</li>
+  </ul>
+  <div class="tip">Số lượng và loại vải bạn sửa được <b>nhớ theo tên chi tiết</b> – mã hàng sau có chi tiết cùng tên sẽ tự điền sẵn.</div>
+</section>
+
+<section id="b4">
+  <h2>4. Màn hình sơ đồ & thanh công cụ</h2>
+  <figure><img src="anh/03-so-do.jpg" alt="Màn hình sơ đồ"><figcaption>Sau khi bấm OK: trang giấy bên trái, bảng chi tiết bên phải.</figcaption></figure>
+  <figure><img src="anh/04-thanh-cong-cu.jpg" alt="Thanh công cụ"><figcaption>Thanh công cụ (hàng trên) và thanh Ghi chú (hàng dưới).</figcaption></figure>
+  <table>
+    <tr><th>Nút</th><th>Tác dụng</th></tr>
+    <tr><td>📂 Mở DXF</td><td>Mở file rập DXF hoặc PDF đã xuất.</td></tr>
+    <tr><td>⇩ Xuất PDF</td><td>Lưu bảng chi tiết ra PDF.</td></tr>
+    <tr><td>🖨 In</td><td>In thẳng ra máy in.</td></tr>
+    <tr><td>☑ Kiểm tra</td><td>Mở lại cửa sổ kiểm tra chi tiết.</td></tr>
+    <tr><td>❓ Hướng dẫn</td><td>Mở trang hướng dẫn này (<kbd>F1</kbd>).</td></tr>
+    <tr><td>Mã đơn</td><td>Mã đơn in ở đầu trang.</td></tr>
+    <tr><td>Khổ giấy / Dọc–Ngang</td><td>A5 → A0, Letter, Legal, khổ dài… Mỗi khổ giữ bố cục riêng.</td></tr>
+    <tr><td>Tỷ lệ</td><td>1:N – số càng nhỏ hình càng to.</td></tr>
+    <tr><td>↺ Xếp lại tự động</td><td>Xếp lại toàn bộ cho vừa trang (bỏ vị trí đã kéo).</td></tr>
+    <tr><td>⤢ Vừa trang</td><td>Thu phóng để thấy trọn trang.</td></tr>
+    <tr><td>◨ Bảng</td><td>Ẩn/hiện bảng bên phải (<kbd>F9</kbd>).</td></tr>
+    <tr><td>⚙ Cài đặt · ⓘ</td><td>Cài đặt chung · Giới thiệu, kiểm tra cập nhật.</td></tr>
+  </table>
+  <h3>Xem trang</h3>
+  <ul>
+    <li><b>Lăn chuột</b> = phóng to / thu nhỏ quanh con trỏ.</li>
+    <li><b>Kéo chỗ trống</b> = kéo cả trang đi. <kbd>Ctrl</kbd> + kéo chỗ trống = khoanh chọn nhiều chi tiết.</li>
+  </ul>
+  <div class="tip">Màn hình nhỏ (1366 px) có thể không đủ chỗ cho mọi nút – các nút cuối nằm trong ô <b>»</b> ở cuối thanh công cụ.</div>
+</section>
+
+<section id="b5">
+  <h2>5. Bảng chi tiết bên phải</h2>
+  <div class="row">
+    <figure><img src="anh/06-bang-ben-phai.jpg" alt="Bảng bên phải"><figcaption>Bảng bên phải – sửa trực tiếp, trang cập nhật ngay.</figcaption></figure>
+    <div style="flex:1 1 300px">
+      <ul>
+        <li>Dòng tóm tắt trên cùng: mã hàng, mã đơn, size gốc, số chi tiết · số miếng, chi tiết không in, chi tiết đã sửa số lượng.</li>
+        <li>Bỏ tick <b>In</b> = gỡ chi tiết khỏi trang; tick lại = đặt vào chỗ trống của dải đúng loại vải.</li>
+        <li>Đổi <b>SL cắt</b>, <b>Loại vải</b>, <b>Ghi chú</b> ngay trong bảng.</li>
+        <li>Bấm vào dòng = chọn chi tiết đó trên trang (và ngược lại).</li>
+        <li>Lăn chuột trên ô số lượng / loại vải <b>không</b> đổi giá trị (tránh sửa nhầm) – bấm vào ô để chọn.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="b6">
+  <h2>6. Kéo thả, loại vải, số lượng</h2>
+  <figure><img src="anh/07-nhieu-loai-vai.jpg" alt="Nhiều loại vải"><figcaption>Mỗi loại vải là một dải có tiêu đề; loại vải ít chi tiết được đặt cạnh nhau để hình to hơn.</figcaption></figure>
+  <ul>
+    <li><b>Kéo chi tiết</b> để đổi vị trí. Kéo sang <b>dải khác</b> = đổi loại vải của chi tiết đó.</li>
+    <li>Kéo <b>đường ranh giữa hai dải</b> lên/xuống để đổi chiều cao dải.</li>
+    <li><b>Nhấp đúp tiêu đề dải</b> để ghi chú cho cả dải (vd “VẢI LÓT – lót lưới”).</li>
+    <li><b>Nhấp đúp chi tiết</b> để mở hộp Sửa chi tiết:</li>
+  </ul>
+  <figure style="max-width:440px"><img src="anh/10-sua-chi-tiet.jpg" alt="Sửa chi tiết"><figcaption>Hộp Sửa chi tiết: tên Việt, số lượng cắt, loại vải, ghi chú.</figcaption></figure>
+  <div class="warn">Đổi loại vải mà dải mới không còn chỗ → phần mềm <b>hỏi có xếp lại cả trang không</b>. Chọn Không thì chi tiết được đặt tạm, bạn tự kéo vào chỗ phù hợp.</div>
+</section>
+
+<section id="b7">
+  <h2>7. Menu chuột phải – xoay, lật, mũi tên canh sợi</h2>
+  <div class="row">
+    <figure style="max-width:300px"><img src="anh/05-menu-chi-tiet.jpg" alt="Menu chuột phải"><figcaption>Chuột phải vào chi tiết.</figcaption></figure>
+    <div style="flex:1 1 300px">
+      <table>
+        <tr><th>Mục</th><th>Tác dụng</th></tr>
+        <tr><td>Số lượng cắt / Loại vải / Ghi chú</td><td>Đổi nhanh không cần mở bảng.</td></tr>
+        <tr><td>↕ Dọc – canh sợi đứng (<kbd>D</kbd>)</td><td>Dựng chi tiết cho canh sợi thẳng đứng.</td></tr>
+        <tr><td>↔ Ngang – canh sợi nằm (<kbd>N</kbd>)</td><td>Đặt canh sợi nằm ngang.</td></tr>
+        <tr><td>Xoay 90° trái / phải, Xoay 180°</td><td>Xoay chi tiết – mũi tên canh sợi xoay cùng hình.</td></tr>
+        <tr><td>⇋ Lật ngang</td><td>Lật trái ↔ phải như nhìn trên màn hình.</td></tr>
+        <tr><td>⇅ Mũi tên canh sợi chỉ lên (cả mã hàng)</td><td>Có ✓ = mọi chi tiết của mã hàng quay sao cho mũi tên chỉ lên; bỏ ✓ = quay 180° cho mũi tên chỉ xuống. Mặc định đặt trong Cài đặt.</td></tr>
+        <tr><td>✎ Sửa chi tiết… / ✕ Không in</td><td>Mở hộp sửa / bỏ chi tiết khỏi trang.</td></tr>
+      </table>
+      <div class="tip">Chọn nhiều chi tiết (<kbd>Ctrl</kbd>+bấm, khoanh chọn, hoặc <kbd>Ctrl</kbd>+<kbd>A</kbd>) rồi bấm <kbd>D</kbd> / <kbd>N</kbd> để dựng tất cả cùng lúc.</div>
+    </div>
+  </div>
+</section>
+
+<section id="b8">
+  <h2>8. Khổ giấy, tỷ lệ, xếp lại tự động</h2>
+  <ul>
+    <li>Đổi <b>Khổ giấy</b> hoặc <b>Dọc/Ngang</b>: khổ đã từng xếp sẽ lấy lại đúng bố cục cũ; khổ mới thì tự xếp.</li>
+    <li>Khi tự xếp (mở lần đầu, bấm <b>↺ Xếp lại tự động</b>), phần mềm thử cả giấy Dọc lẫn Ngang và <b>tự chọn hướng cho hình to hơn</b>, báo ở thanh trạng thái dưới cùng. Không thích thì chọn lại hướng giấy.</li>
+    <li>Ô <b>Tỷ lệ 1:N</b>: gõ số để phóng/thu toàn bộ chi tiết (giữ tâm từng chi tiết). Tỷ lệ in ở chân trang.</li>
+  </ul>
+  <div class="tip">Hình quá nhỏ? Thường do có nhiều loại vải / nhiều dải. Thử <b>↺ Xếp lại tự động</b>, đổi sang khổ A3, hoặc gộp bớt loại vải.</div>
+</section>
+
+<section id="b9">
+  <h2>9. Ghi chú trên trang (chữ, mũi tên, hình)</h2>
+  <figure><img src="anh/08b-ghi-chu-gan.jpg" alt="Ghi chú"><figcaption>Chữ đỏ, mũi tên và vòng khoanh – giống comment trên PDF.</figcaption></figure>
+  <ol>
+    <li>Ở thanh <b>Ghi chú</b> bấm <b>T Chữ</b> rồi bấm vào trang → gõ nội dung (nhiều dòng được).</li>
+    <li><b>➚ Mũi tên</b>: kéo trên trang từ điểm đầu đến điểm cuối.</li>
+    <li><b>○ Tròn / □ Vuông / ▭ Chữ nhật</b>: kéo để vẽ khung khoanh vùng.</li>
+    <li><b>Màu, Cỡ chữ, Nét</b>: áp cho ghi chú đang chọn và ghi chú vẽ sau.</li>
+  </ol>
+  <ul>
+    <li>Tay nắm <b style="color:#e08a1e">cam</b> = xoay (hút 0/45/90°, giữ <kbd>Shift</kbd> = bước 15°). Tay nắm <b style="color:#2e86de">xanh</b> = kéo dài mũi tên / đổi cỡ hình.</li>
+    <li>Nhấp đúp chữ để sửa; chuột phải ghi chú: màu, góc, cỡ, đậm, nền trắng, khung, nhân đôi, xóa.</li>
+    <li><kbd>Delete</kbd> xóa ghi chú đang chọn, <kbd>Esc</kbd> thôi dùng công cụ, <kbd>Ctrl</kbd>+<kbd>Z</kbd> hoàn tác.</li>
+  </ul>
+</section>
+
+<section id="b10">
+  <h2>10. Xuất PDF và in</h2>
+  <div class="row">
+    <figure><img src="anh/11-pdf-trang-1.jpg" alt="PDF trang 1"><figcaption>Trang 1: bảng chi tiết (hình vẽ vector, in rõ ở mọi khổ).</figcaption></figure>
+    <figure><img src="anh/11-pdf-trang-2.jpg" alt="PDF trang 2"><figcaption>Trang 2: bảng liệt kê chi tiết + tổng theo loại vải + chữ ký.</figcaption></figure>
+  </div>
+  <ul>
+    <li><b>⇩ Xuất PDF</b> (<kbd>Ctrl</kbd>+<kbd>E</kbd>): chọn nơi lưu, tên file tự đặt theo mã hàng.</li>
+    <li><b>🖨 In</b> (<kbd>Ctrl</kbd>+<kbd>P</kbd>): in thẳng ra máy in.</li>
+    <li>File PDF có kèm dữ liệu sơ đồ → gửi cho máy khác, mở lại bằng <b>📂 Mở DXF</b> (chọn file PDF) để sửa tiếp.</li>
+    <li>Cần ghi thêm chữ thì ghi ngay trong phần mềm này. PDF đã ghi thêm bằng phần mềm khác vẫn mở lại được, nhưng chữ thêm đó không có trong sơ đồ; khi xuất, phần mềm gợi ý tên mới để khỏi ghi đè.</li>
+    <li>Tắt trang bảng liệt kê, đổi tên NVKT / người ký duyệt trong <b>⚙ Cài đặt</b>.</li>
+  </ul>
+</section>
+
+<section id="b11">
+  <h2>11. Cài đặt</h2>
+  <div class="row">
+    <figure style="max-width:520px"><img src="anh/09-cai-dat.jpg" alt="Cài đặt"><figcaption>⚙ Cài đặt.</figcaption></figure>
+    <div style="flex:1 1 300px">
+      <ul>
+        <li><b>Tên công ty, NVKT, Người ký duyệt</b>: in ở đầu và chân trang.</li>
+        <li><b>Khổ / hướng giấy mặc định</b> cho mã hàng mở lần đầu.</li>
+        <li><b>Loại vải</b>: mỗi dòng một loại, theo thứ tự từ trên xuống trên trang.</li>
+        <li><b>Danh sách chọn SL file / SL cắt</b>: các số hiện trong ô chọn (vd 0, 1, 2, 3).</li>
+        <li><b>Hướng chi tiết khi tự xếp</b>: canh sợi dọc (mặc định), canh sợi ngang, hoặc theo cạnh dài.</li>
+        <li><b>Mũi tên canh sợi</b>: Chỉ lên (mặc định) hoặc Chỉ xuống phía gấu. Mã hàng nào khác thì chuột phải để đổi riêng.</li>
+        <li>In mã chi tiết + size bên trong hình, in trang bảng liệt kê, in dòng bản quyền.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="b12">
+  <h2>12. Phím tắt</h2>
+  <table>
+    <tr><th>Phím</th><th>Tác dụng</th><th>Phím</th><th>Tác dụng</th></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>Mở file</td><td><kbd>Ctrl</kbd>+<kbd>E</kbd></td><td>Xuất PDF</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>P</kbd></td><td>In</td><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td><td>Cửa sổ kiểm tra</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>R</kbd></td><td>Xếp lại tự động</td><td><kbd>Ctrl</kbd>+<kbd>0</kbd></td><td>Vừa trang</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Hoàn tác</td><td><kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td>Làm lại</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>A</kbd></td><td>Chọn tất cả chi tiết</td><td><kbd>D</kbd> / <kbd>N</kbd></td><td>Dựng dọc / ngang chi tiết đang chọn</td></tr>
+    <tr><td><kbd>Delete</kbd></td><td>Xóa ghi chú đang chọn</td><td><kbd>Esc</kbd></td><td>Thôi công cụ ghi chú</td></tr>
+    <tr><td><kbd>F9</kbd></td><td>Ẩn/hiện bảng bên phải</td><td><kbd>F1</kbd></td><td>Mở hướng dẫn này</td></tr>
+  </table>
+</section>
+
+<section id="b13">
+  <h2>13. Cập nhật phần mềm</h2>
+  <ul>
+    <li>Bản mới đăng ở <a href="https://desk.ap.vn/bang-chi-tiet.html#tai-ve">desk.ap.vn/bang-chi-tiet.html</a>. Tải file <code>.run</code> mới rồi chạy như lần cài đầu – bản cũ được thay, không cần gỡ.</li>
+    <li>Dữ liệu (mã hàng đã sửa, từ điển tên Việt, cài đặt) <b>không mất</b> khi cài bản mới.</li>
+  </ul>
+</section>
+
+<section id="b14">
+  <h2>14. Hỏi đáp – xử lý lỗi</h2>
+  <h3>Cùng một file nhưng máy này hình to, máy kia hình nhỏ?</h3>
+  <p>Số lượng, loại vải đã sửa được lưu riêng trên từng máy. Máy có nhiều loại vải hơn sẽ có nhiều dải hơn → hình nhỏ hơn. Bấm <b>↺ Xếp lại tự động</b>, hoặc gửi file PDF đã xuất sang máy kia để mở đúng như máy gốc.</p>
+  <h3>Mũi tên canh sợi bị ngược / chi tiết lộn ngược?</h3>
+  <p>Chuột phải vào chi tiết → bật/tắt <b>⇅ Mũi tên canh sợi chỉ lên (cả mã hàng)</b>. Cả chi tiết quay 180° theo mũi tên, vị trí giữ nguyên.</p>
+  <h3>Có vạch kẻ dài chạy ngang trang?</h3>
+  <p>Do file DXF có điểm vẽ lạc ra xa (lỗi khi vẽ trong Modaris). Phần mềm tự bỏ điểm đó và báo <b>⚠</b> trong cửa sổ kiểm tra – nên sửa lại chi tiết đó trong Modaris rồi xuất lại.</p>
+  <h3>Báo “File chỉ có 1 khối cho mỗi size”?</h3>
+  <p>File là bản vẽ chưa tách chi tiết. Trong Modaris tách chi tiết rồi xuất DXF lại.</p>
+  <h3>Chữ tiếng Trung hiện ô vuông?</h3>
+  <p>Máy thiếu phông chữ Trung. Bản cài tự tải phông Noto CJK; nếu vẫn lỗi hãy liên hệ hỗ trợ.</p>
+  <h3>Lỡ tay sửa sai?</h3>
+  <p><kbd>Ctrl</kbd>+<kbd>Z</kbd> hoàn tác (tối đa 100 bước). Muốn làm lại từ đầu: <b>☑ Kiểm tra</b> → <b>↺ Lấy lại mặc định</b>.</p>
+</section>
+
+<footer>Bảng chi tiết · <a href="https://desk.ap.vn/bang-chi-tiet.html">desk.ap.vn</a> · Hỗ trợ: 0935 602 844</footer>
+</main>
+</div>
+<div id="zoom"><img alt=""></div>
+<script>
+const z = document.getElementById('zoom'), zi = z.querySelector('img');
+document.querySelectorAll('figure img').forEach(i => i.onclick = () => { zi.src = i.src; z.style.display = 'flex'; });
+z.onclick = () => z.style.display = 'none';
+document.addEventListener('keydown', e => { if (e.key === 'Escape') z.style.display = 'none'; });
+document.getElementById('q').oninput = e => {
+  const t = e.target.value.trim().toLowerCase();
+  document.querySelectorAll('main section').forEach(s => s.classList.toggle('hide', t && !s.textContent.toLowerCase().includes(t)));
+};
+</script>
+</body>
+</html>

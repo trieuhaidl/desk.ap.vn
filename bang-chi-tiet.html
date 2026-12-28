@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bảng chi tiết – tách chi tiết rập DXF ra PDF bảng chi tiết cắt | desk.ap.vn</title>
+<meta name="description" content="Phần mềm Bảng chi tiết cho phòng kỹ thuật may: đọc file rập DXF-AAMA, tự tách từng chi tiết, xếp theo loại vải, xuất PDF bảng chi tiết cắt. Dùng thay chức năng in bảng chi tiết trên phần mềm Gerber. Chạy trên Linux Mint.">
+<link rel="canonical" href="https://desk.ap.vn/bang-chi-tiet.html">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">desk.ap.vn</a><nav><a href="linuxdvr.html">LinuxDVR</a><a href="bang-chi-tiet.html" aria-current="page">Bảng chi tiết</a><a href="#tai-ve">Tải về</a><a href="#lien-he">Liên hệ</a></nav></div></header>
+<main>
+<div class="intro"><div class="wrap">
+<h1>Bảng chi tiết – từ file rập DXF ra PDF bảng chi tiết cắt</h1>
+<p>Phần mềm cho phòng kỹ thuật may. Mở file rập <b>DXF</b>, phần mềm tự <b>tách từng chi tiết</b>, xếp lên trang theo loại vải và xuất <b>PDF bảng chi tiết cắt</b> kèm bảng liệt kê, sẵn sàng in cho tổ cắt.</p>
+<div class="btns"><a class="btn" href="#tai-ve">Tải bản 0.2.29</a><a class="btn ghost" href="bang-chi-tiet/huong-dan/">Hướng dẫn sử dụng</a></div>
+<nav class="toc" aria-label="Mục lục"><a href="#chuc-nang">Chức năng chính</a><a href="#hinh-anh">Hình ảnh</a><a href="#tai-ve">Tải về</a><a href="#cai-dat">Cài đặt</a><a href="#su-dung">Cách dùng</a><a href="#hoi-dap">Hỏi đáp</a></nav>
+</div></div>
+
+<section id="chuc-nang"><div class="wrap"><h2>Chức năng chính</h2>
+<div class="box"><h3>Tách chi tiết file DXF thành PDF bảng chi tiết, thay chức năng tương ứng của phần mềm Gerber</h3>
+<p>Thay vì phải mở phần mềm Gerber để in bảng chi tiết, phòng kỹ thuật chỉ cần xuất file rập ra <b>DXF chuẩn AAMA</b> rồi mở bằng Bảng chi tiết. Phần mềm đọc đủ từng chi tiết, đúng số lượng, ký hiệu, tên chi tiết trong file, vẽ lại đường cắt, đường may, canh sợi, dấu bấm, rồi xuất PDF. Không cần cài Gerber, không cần giấy phép Gerber trên máy in bảng.</p></div>
+<div class="feat">
+<div><h3>Đọc file DXF-AAMA</h3><p>File rập chuẩn AAMA đã tách sẵn chi tiết (đã thử với file xuất từ Lectra Modaris). Đọc được tên chi tiết tiếng Trung phồn thể / giản thể, tiếng Nhật.</p></div>
+<div><h3>Tự tách và kiểm tra chi tiết</h3><p>Cửa sổ kiểm tra liệt kê từng chi tiết: ký hiệu, tên, số lượng trong file. Tự bỏ tấm dựng hình, rập tinh, rập thành phẩm. Báo lỗi file như điểm vẽ lạc, file chưa tách chi tiết.</p></div>
+<div><h3>Xếp theo loại vải</h3><p>Mỗi loại vải (vải chính, vải lót, dựng keo, lót túi…) là một dải trên trang. Phần mềm tự đoán loại vải theo tên chi tiết và nhớ lại cho mã hàng sau.</p></div>
+<div><h3>Sửa số lượng, kéo thả</h3><p>Sửa số lượng cắt (vd chi tiết cắt đôi X2), kéo chi tiết đổi vị trí, kéo sang dải khác để đổi loại vải, xoay, lật, dựng theo canh sợi.</p></div>
+<div><h3>Ghi chú như trên PDF</h3><p>Thêm chữ, mũi tên, khoanh tròn: IN ÉP, THÊU, qua chuyền ủi keo… ngay trên trang trước khi xuất.</p></div>
+<div><h3>PDF 2 trang</h3><p>Trang 1 là bảng chi tiết (hình vector, in rõ ở mọi khổ A5 → A0). Trang 2 là bảng liệt kê: mã chi tiết, loại vải, số lượng, kích thước, diện tích, tổng theo loại vải, NVKT và người ký duyệt.</p></div>
+<div><h3>Mở lại để sửa tiếp</h3><p>File PDF đã xuất mang theo dữ liệu sơ đồ: gửi cho máy khác, mở lại bằng phần mềm là sửa tiếp được, không cần file DXF.</p></div>
+<div><h3>Nhớ theo mã hàng</h3><p>Số lượng, loại vải, vị trí, ghi chú, tên tiếng Việt được tự lưu. Mở lại cùng mã hàng thấy đúng như lần trước.</p></div>
+</div></div></section>
+
+<section id="hinh-anh"><div class="wrap"><h2>Hình ảnh</h2><p class="small">Ảnh chụp từ phần mềm với file rập mẫu (dữ liệu giả). Bấm vào ảnh để xem lớn.</p>
+<div class="gallery">
+<figure class="full"><a href="assets/bct/03-so-do.jpg"><img src="assets/bct/03-so-do.jpg" alt="Màn hình sơ đồ bảng chi tiết" loading="lazy" width="1366" height="740"></a><figcaption>Trang bảng chi tiết bên trái, bảng chi tiết bên phải</figcaption></figure>
+<figure class="full"><a href="assets/bct/02-cua-so-kiem-tra.jpg"><img src="assets/bct/02-cua-so-kiem-tra.jpg" alt="Cửa sổ kiểm tra chi tiết" loading="lazy" width="1100" height="640"></a><figcaption>Cửa sổ kiểm tra chi tiết khi mở file</figcaption></figure>
+<figure><a href="assets/bct/11-pdf-trang-1.jpg"><img src="assets/bct/11-pdf-trang-1.jpg" alt="PDF trang 1 bảng chi tiết" loading="lazy" width="580" height="820"></a><figcaption>PDF trang 1: bảng chi tiết cắt</figcaption></figure>
+<figure><a href="assets/bct/11-pdf-trang-2.jpg"><img src="assets/bct/11-pdf-trang-2.jpg" alt="PDF trang 2 bảng liệt kê" loading="lazy" width="580" height="820"></a><figcaption>PDF trang 2: bảng liệt kê + tổng theo loại vải</figcaption></figure>
+<figure class="full"><a href="assets/bct/08b-ghi-chu-gan.jpg"><img src="assets/bct/08b-ghi-chu-gan.jpg" alt="Ghi chú trên trang" loading="lazy" width="1100" height="640"></a><figcaption>Ghi chú chữ, mũi tên, khoanh vùng</figcaption></figure>
+</div></div></section>
+
+<section id="tai-ve"><div class="wrap"><h2>Tải về</h2>
+<div class="two">
+<div class="box"><h3>Bảng chi tiết 0.2.29</h3><p>Cho Linux Mint 22 / Ubuntu 24.04 (64 bit), khoảng 102 MB, đã gồm phông chữ Trung.</p>
+<p><a class="btn" href="https://github.com/trieuhaidl/bangchitiet-releases/releases/download/v0.2.29/bang-chi-tiet-0.2.29.run" data-dl="bangchitiet-run">Tải file cài đặt (.run)</a></p>
+<p><a href="https://github.com/trieuhaidl/bangchitiet-releases/releases/download/v0.2.29/MAU001.DH-0001.dxf" data-dl="bangchitiet-mau">File rập mẫu để thử (.dxf)</a> · <a href="bang-chi-tiet/huong-dan/">Hướng dẫn sử dụng</a> · <a href="https://github.com/trieuhaidl/bangchitiet-releases/releases">Các bản trước</a></p>
+<p class="small">Kiểm tra file tải về (SHA-256): <code>51cba415e41f62923f61d3af91e298a1b171c4f9301626f915c273bd27ab1007</code></p></div>
+<div class="box"><h3>Cần chuẩn bị</h3><ul>
+<li>Máy tính chạy <a href="cai-linux-mint.html">Linux Mint 22</a> (Xfce hoặc Cinnamon), RAM từ 4 GB.</li>
+<li>File rập xuất ra <b>DXF chuẩn AAMA</b>, đã tách chi tiết.</li>
+<li>Không cần Internet, không cần mật khẩu quản trị để cài.</li>
+</ul></div>
+</div></div></section>
+
+<section id="cai-dat"><div class="wrap"><h2>Cài đặt</h2>
+<ol class="steps">
+<li><h3>Tải file cài đặt</h3><p>Bấm nút ở trên, file <code>bang-chi-tiet-0.2.29.run</code> nằm trong thư mục <i>Tải về</i>. Có thể chép sang USB mang đi cài máy khác.</p></li>
+<li><h3>Chạy file cài</h3><p>Chuột phải vào file → <i>Thuộc tính</i> → <i>Quyền</i> → tick <i>Cho phép chạy như chương trình</i>, rồi bấm đúp → <i>Chạy</i>. Hoặc mở Terminal và gõ:</p>
+<pre><code>bash ~/Tải\ về/bang-chi-tiet-0.2.29.run</code></pre></li>
+<li><h3>Mở phần mềm</h3><p>Cài xong có biểu tượng <b>Bảng chi tiết</b> trong menu ứng dụng và trên màn hình nền.</p></li>
+<li><h3>Cài bản mới</h3><p>Tải file <code>.run</code> mới và chạy như trên. Cài đặt, từ điển tên Việt, mã hàng đã sửa vẫn giữ nguyên. Gỡ: <code>bash bang-chi-tiet-&lt;bản&gt;.run --go-bo</code>.</p></li>
+</ol></div></section>
+
+<section id="su-dung"><div class="wrap"><h2>Cách dùng nhanh</h2>
+<ol class="steps">
+<li><h3>Xuất file rập ra DXF</h3><p>Trong phần mềm vẽ rập, xuất mã hàng ra <b>DXF chuẩn AAMA</b>, đã tách chi tiết. Đặt tên file kèm mã đơn trong ngoặc, ví dụ <code>MAU001(DH-0001).dxf</code>, để phần mềm tự lấy mã đơn.</p></li>
+<li><h3>Mở file</h3><p>Bấm <i>📂 Mở DXF</i> hoặc kéo file thả vào cửa sổ. Cửa sổ kiểm tra hiện ra: tick chi tiết cần in, sửa <i>SL cắt</i>, chọn <i>Loại vải</i>, bấm <i>OK – Xếp sơ đồ</i>.</p></li>
+<li><h3>Chỉnh trang</h3><p>Kéo chi tiết để đổi vị trí, chuột phải để xoay / lật, thêm ghi chú. Đổi khổ giấy, hướng giấy, tỷ lệ trên thanh công cụ.</p></li>
+<li><h3>Xuất PDF hoặc in</h3><p>Bấm <i>⇩ Xuất PDF</i> (Ctrl+E) hoặc <i>🖨 In</i> (Ctrl+P). Tên công ty, NVKT, người ký duyệt đặt trong <i>⚙ Cài đặt</i>.</p></li>
+</ol>
+<p><a class="btn ghost" href="bang-chi-tiet/huong-dan/">Xem hướng dẫn sử dụng đầy đủ (14 mục, có hình)</a></p>
+</div></section>
+
+<section id="hoi-dap"><div class="wrap"><h2>Hỏi đáp</h2>
+<details><summary>Có cần cài Gerber hay Lectra trên máy không?</summary><p>Không. Chỉ cần file DXF đã xuất từ phần mềm vẽ rập. Máy in bảng chi tiết chỉ cần cài Bảng chi tiết.</p></details>
+<details><summary>Phần mềm vẽ rập nào dùng được?</summary><p>Phần mềm nào xuất được DXF chuẩn AAMA, đã tách chi tiết. Hiện đã thử kỹ với file xuất từ Lectra Modaris. Gặp file không đọc đúng, gửi file cho chúng tôi để bổ sung.</p></details>
+<details><summary>Số lượng chi tiết trong PDF khác bảng chi tiết cũ?</summary><p>Phần mềm lấy số lượng trong file DXF. File thường ghi 1 cho chi tiết cắt đôi; sửa thành X2 ở cột <i>SL cắt</i> một lần, phần mềm nhớ cho các mã hàng sau có chi tiết cùng tên.</p></details>
+<details><summary>Có chạy trên Windows không?</summary><p>Hiện chỉ có bản cho Linux Mint / Ubuntu.</p></details>
+<p class="small">Bảng chi tiết là phần mềm độc lập, không liên quan tới Gerber Technology hay Lectra. Tên các hãng chỉ dùng để mô tả loại file và chức năng tương ứng.</p>
+</div></section>
+
+<section id="lien-he"><div class="wrap"><h2>Liên hệ</h2><p class="note">Hỗ trợ cài đặt, góp ý: điện thoại <a href="tel:0935602844">0935 602 844</a> hoặc <a href="https://zalo.me/0935602844">nhắn Zalo</a>.</p></div></section>
+</main>
+<footer><div class="wrap">© 2026 desk.ap.vn · Trang chỉ đếm lượt xem ẩn danh, không dùng cookie</div></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
